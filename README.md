@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am Ali, I am 17 and a backend developer in Azerbaijan and a computer engineering student at [Baku Higher Oil School](https://bhos.edu.az/en).
+I am Ali, I am 18 and a backend developer in Azerbaijan working at [Baku City Residences](https://bcr.az/) and a computer engineering student at [Baku Higher Oil School](https://bhos.edu.az/en).
 
 I enjoy building websites.
 
